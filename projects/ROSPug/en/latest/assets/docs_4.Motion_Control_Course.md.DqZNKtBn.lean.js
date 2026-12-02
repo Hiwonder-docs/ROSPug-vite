@@ -382,6 +382,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ], -1)),
     _cache[41] || (_cache[41] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "1203 / 1214" },
       height: "1214",
       width: "1203",
       src: _imports_13,
@@ -519,6 +520,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ], -1)),
     _cache[48] || (_cache[48] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "1268 / 1024" },
       height: "1024",
       width: "1268",
       src: _imports_14,
